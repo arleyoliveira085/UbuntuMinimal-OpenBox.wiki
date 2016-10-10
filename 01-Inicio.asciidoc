@@ -77,11 +77,13 @@ verifique se existe o seguinte treixo de código,caso não tenha adicione :
 
 if [[ -z "$DISPLAY" ]] && [[ $(tty) = /dev/tty1 ]]; then
  
-. startx
+startx
 
- logout
+logout
 
 fi
+
+
 
 Reinicie a maquina, ao se logar der o comando "startx",e vai ser iniciado o servidor grafico junto com o openbox.
 
