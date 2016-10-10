@@ -1,1 +1,1 @@
-Welcome to the UbuntuMinimal-OpenBox wiki!
+Olá esse tutorial é para aqueles que querem criar ou produzir uma distro de Linux com uso de hardware com 1gb de ram,coisa básica para aproveitar aquelas maquinas antigas que iriam para o linux.
