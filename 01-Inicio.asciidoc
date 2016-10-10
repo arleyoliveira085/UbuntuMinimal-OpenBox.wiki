@@ -57,6 +57,7 @@ comando: apt-get install terminator
 -----------------------------------------------------------------------------------------
 ####################################################################################
 #         Instalando Servidor Gráfico e Gerenciador de Janelas: OpenBox            #
+#         Configurando para iniciar automaticamente ao logar                       #
 ####################################################################################
 -----------------------------------------------------------------------------------------
 comando: apt-get install xinit openbox
@@ -71,23 +72,25 @@ Vamos começa com o arquivo ".profile"
 
 Na sua home execute o seguinte comando:  nano  .profile 
 
-verifique se existe o seguinte treixo de código,caso não tenha adcione :
+verifique se existe o seguinte treixo de código,caso não tenha adicione :
 
 if [[ -z "$DISPLAY" ]] && [[ $(tty) = /dev/tty1 ]]; then
- . startx
+ 
+. startx
+
  logout
+
 fi
 
 Reinicie a maquina, ao se logar der o comando "startx",e vai ser iniciado o servidor grafico junto com o openbox.
 
-OBS: Se não for iniciado,poderá ver um "Plano B" para a situação,mas cuidado,o plano B só funciona se o Login AUTOMATICO
-estiver desabilitado,nesse caso 
+OBS: Se não for iniciado,poderá ver um "Plano B" para a situação,mas cuidado,o plano B só funciona se o Login AUTOMATICO estiver desabilitado,nesse caso 
 
 Na sua home,crie o arquivo " .xinitrc"
 
 comando : nano .xinitrc 
 
-adcione essa linha de codigo dentro do arquivo criado : exec openbox
+adicione essa linha de código dentro do arquivo criado : exec openbox
 
 Salve o arquivo e reinicie.
 
