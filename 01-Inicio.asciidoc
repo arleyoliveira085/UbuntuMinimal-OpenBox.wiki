@@ -82,7 +82,7 @@ if [[ -z "$DISPLAY" ]] && [[ $(tty) = /dev/tty1 ]]; then
  logout
 
 fi
---------------------------------------------------------------
+
 Reinicie a maquina, ao se logar der o comando "startx",e vai ser iniciado o servidor grafico junto com o openbox.
 
 OBS: Se não for iniciado,poderá ver um "Plano B" para a situação,mas cuidado,o plano B só funciona se o Login AUTOMATICO estiver desabilitado,nesse caso 
