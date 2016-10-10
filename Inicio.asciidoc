@@ -29,10 +29,10 @@ Se por acaso o sistema não crie as pastas padrão de usuário tipo: Musicas,Doc
 " xdg-user-dirs-update ".
 -----------------------------------------------------------------------------------------
 
-####################################################################
-# ATIVANDO O LOGIN AUTOMATICAMENTE PARA NÃO PRECISAR               #
-# DIGITAR LOGIN E SENHA AO LIGAR A MAQUINA                         #
-####################################################################     
+####################################################################################
+# ATIVANDO O LOGIN AUTOMATICAMENTE PARA NÃO PRECISAR  DIGITAR LOGIN  E SENHA       #
+#                          AO LIGAR A MAQUINA                                      #
+####################################################################################
 -----------------------------------------------------------------------------------------
 
 
