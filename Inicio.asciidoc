@@ -100,7 +100,11 @@ Execute o comando: apt-get install lxpanel
 
 para instalar o lxpanel em seguida precisa configurar
 
+execute o comando: 
+
 mkdir -p ~/.config/openbox
+
+execute o comando: 
 $ cp -av /etc/xdg/openbox/* ~/.config/openbox/
 
 Dito isto, vamos configurar o início da sessão OpenBox.
