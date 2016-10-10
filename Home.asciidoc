@@ -1,0 +1,56 @@
+                                  CRIANDO SEU UBUNTULINUX DO ZERO !!!                                          
+####################################################################################################################
+#                                                                                                                  #
+#   Antes de mais nada,por gentileza, não ative a criptografia de pastas no momento da instalação do S.O!!         #
+#   Devido a ativação criptografia ,poderá ter conflitos no incializador automatico de login                       #
+#                                                                                                                  #
+#                                                                            Feito por: Arley Oliveira             #
+####################################################################################################################
+
+Com o intuito de ajudar varias pessoas a se aprofundar a montar um linux somente com programas e componentes essenciais
+montei esse tutorial,então não se aplica em casos de uso em empresas,pois como citado acima o sistema não possui cript-
+ografia e pode ficar desprotegido,utilize em maquinas antigas e que iriam ser jogadas no lixo(Alguns dos procedimentos
+podem ser utilizados com o super usuário ou root).
+
+Utilizei : Ubuntu Minimal 16.04 64x xenial 
+
+
+1gb de ram 10gb HD
+
+
+
+
+
+Se por acaso o sistema não crie as pastas padrão de usuário tipo: Musicas,Documentos
+,Download etc, utilize desse comando: 
+
+" xdg-user-dirs-update ".
+-----------------------------------------------------------------------------------------
+
+
+############ATIVANDO O LOGIN AUTOMATICAMENTE PARA NÃO PRECISAR DIGITAR LOGIN E SENHA AO LIGAR A MAQUINA!!###########
+-----------------------------------------------------------------------------------------
+
+
+ABRA O ARQUIVO COM O COMANDO  : nano /lib/systemd/system/getty@.service
+
+Adcione a linha:
+
+ExecStart=-/sbin/agetty -a digiteaquionomedousuario %I 38400
+
+obs:Existe um comando que inicia com "ExecStart, esse mesmo você apenas insere um "#" na frente para que o mesmo
+venha a ficar comentado e não seja executado pelo sistema,pode futuramente precisar,não apague o comando.
+
+obs2: o nome de usuário precisa ser identico ao mesmo, se for maisculo digite da mesma forma assim se 
+for ao contrario.
+
+Depois salve e em seguida execute o comando :systemctl daemon-reload
+
+Reinicie a maquina para testar
+-----------------------------------------------------------------------------------------
+###################################INSTALANDO EMULADOR DE TERMINAL : TERMINATOR#######################################
+-----------------------------------------------------------------------------------------
+comando: apt-get install terminator
+-----------------------------------------------------------------------------------------
+######################Instalando Servidor Grágico e Gerenciador de Janelas: OpenBox ################################
+-----------------------------------------------------------------------------------------
