@@ -20,9 +20,6 @@ Utilizei : Ubuntu Minimal 16.04 64x xenial
 1gb de ram 10gb HD
 
 
-
-
-
 Se por acaso o sistema não crie as pastas padrão de usuário tipo: Musicas,Documentos
 ,Download etc, utilize desse comando: 
 
@@ -122,3 +119,25 @@ E ADCIONE O COMANDO NO FINAL :
 (nohup /usr/bin/lxpanel &) 
 
 SALVE E REINICIE O PC.
+
+-----------------------------------------------------------------------------------------
+####################################################################################
+#   CONFIGURANDO AUDIO ==> ALSA UTILS AUDIO DO UBUNTU (CASO UBUNTU SEM ÁUDIO )     #
+####################################################################################
+-----------------------------------------------------------------------------------------
+ABRA O TERMINAL E DIGITE O COMANDO:
+
+$ alsactl init
+se por acaso  alsa-utils não tiver instalado utilize o comando a seguir como super usuário e repita o comando acima.
+
+comando : apt-get install alsa-utils
+
+Pronto seu plugin de audio está funcionando,verifique se ao reiniciar continua ativo,no meu caso só precisei utilizar 
+uma vez e ele já ativa.
+
+Pode ser que se ele não inicializar junto com o s.o,precise botar o comando para executar junto com o openbox.
+
+Depois disso adcione a barra de volume na barra de tarefas fo lxpanel, para isso clic com o direito do na barra de tarefas
+e clic em "Adcionar ou Remover itens do Painel" click na aba "MINI APLICATIVOS" e procure o botão "ADCIONAR" e click ,
+procure pela opção com o titulo "barra de volume" ou "controle volume" e click em adcionar e pronto note que vai adcionar 
+um icone de volume na barra de tarefas próximo ao relógio.
