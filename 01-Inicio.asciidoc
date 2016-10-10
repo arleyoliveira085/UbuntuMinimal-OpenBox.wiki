@@ -74,7 +74,7 @@ Na sua home execute o seguinte comando:  nano  .profile
 
 verifique se existe o seguinte treixo de código,caso não tenha adicione :
 
--------------------------------------------------------------
+
 if [[ -z "$DISPLAY" ]] && [[ $(tty) = /dev/tty1 ]]; then
  
 . startx
