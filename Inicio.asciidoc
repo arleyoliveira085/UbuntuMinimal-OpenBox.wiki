@@ -112,7 +112,9 @@ OBS: FAÇA COMO USUÁRIO COMUM,SE POR ACASO QUISER FAZER COMO ROOT,SÓ VAI ATIVA
 USE O SEU USUARIO COMUM.
 
 
- nano ~/.config/openbox/autostart  E ADCIONE O COMANDO NO FINAL : 
+ nano ~/.config/openbox/autostart  
+
+E ADCIONE O COMANDO NO FINAL : 
 
 
 #Painel Lxpanel.
