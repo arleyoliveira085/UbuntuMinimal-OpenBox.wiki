@@ -116,6 +116,7 @@ USE O SEU USUARIO COMUM.
 
 
 #Painel Lxpanel.
+
 (nohup /usr/bin/lxpanel &) 
 
 SALVE E REINICIE O PC.
