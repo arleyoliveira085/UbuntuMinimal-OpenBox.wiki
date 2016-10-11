@@ -96,7 +96,28 @@ comando : nano .xinitrc
 adicione essa linha de código dentro do arquivo criado : exec openbox
 
 Salve o arquivo e reinicie.
+-----------------------------------------------------------------------------------------
+####################################################################################
+# Configurando o papel de parede via linha de comando                              #
+####################################################################################
+-----------------------------------------------------------------------------------------
+Instale o programa que vai trocar seu wallpaper:
+comando : apt-get install feh
 
+em seguida procure no diretório do usuário o seguinte arquivo:
+
+nano .config/openbox/autostart
+no final dele adcione o comando : 
+
+(nohup /usr/bin/feh --image-bg black --bg-fill '/home/ubuntu/Imagens/marvel.jpg' &)
+
+feh => programa para wallpaper 
+
+--image-bg black --bg-fill ==> imagem com fundo preto
+
+As opções: fill=encher, center=centrado e scale=escalonado. 
+
+Só tirar o 'fill' e por uma dessas aí caso tu prefira.
 -----------------------------------------------------------------------------------------
 ####################################################################################
 # Instalando Menu e Barra de Tarefas e Configurando para iniciar junto com o S.O   #
