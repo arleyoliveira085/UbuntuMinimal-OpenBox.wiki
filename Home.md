@@ -16,3 +16,10 @@ exemplo:
 xrandr -s 1360x768 
 
 e automaticamente ajusta a tela :P 
+---------------------------------------
+##########################################
+#Montando pastas compartilhada no linux  #
+##########################################
+---------------------------------------
+
+mount -t vboxsf pastacompartilhadacomvm /home/lubuntu/montado
