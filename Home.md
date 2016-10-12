@@ -23,3 +23,23 @@ e automaticamente ajusta a tela :P
 ---------------------------------------
 
 mount -t vboxsf pastacompartilhadacomvm /home/lubuntu/montado
+
+---------------------------------------
+##########################################
+#Criando lançador no OPENBOX na area de trabalho #
+##########################################
+---------------------------------------
+
+Na sua area de trabalho execute o comando:
+
+nano nomedoatalho.destkop
+
+e adcione esse bloco de informações: 
+
+[Desktop Entry]
+Type=Application
+Name=NomeAplicativo -> Nome do Aplicativo
+Comment=Comentário aplicativo -> Comentário
+Icon=/opt/jxplorer/images/logo_32_trans.gif -> Icone
+Exec=/opt/jxplorer/jxplorer.sh -> Executável
+Terminal=false -> Vai executar em terminal ou não.
