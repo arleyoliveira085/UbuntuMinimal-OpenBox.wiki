@@ -64,7 +64,7 @@ apt-get install unrar zip p7zip
 Descompactado Arquivos
 zip:
 
-gunzip nomedoarquivo.zip
+unzip nomedoarquivo.zip
 
 rar:
 
