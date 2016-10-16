@@ -1,0 +1,9 @@
+--------------------------------
+Esse pacote instala praticamente tudo, exceto o gerenciador de sessão 
+-------------------------------
+
+abra seu terminal e instale
+
+comando : apt-get update
+
+comando : apt-get install lxsession
