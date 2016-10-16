@@ -47,3 +47,24 @@ Icon=/opt/jxplorer/images/logo_32_trans.gif -> Icone
 Exec=/opt/jxplorer/jxplorer.sh -> Executável
 
 Terminal=false -> Vai executar em terminal ou não.
+
+---------------------------------------
+##########################################
+#DEBIAN E CONFIGURAÇÕES #
+##########################################
+---------------------------------------
+
+Instalar o gerenciadro de  login
+
+apt-get install lightdm xdm 
+
+
+alternando de gerenciador de login:
+
+dpkg-reconfigure gdm
+
+
+mais informações acesse:
+
+https://concani3.wordpress.com/2014/09/06/gerenciadores-de-login-no-debian/
+
