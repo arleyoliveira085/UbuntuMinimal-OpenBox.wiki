@@ -74,9 +74,15 @@ ADCIONANDO SEU USUÁRIO AO GRUPO SUDO
 
 Solução
 1. Logue-se como root.
+
 2. Dê o comando:
+
 # visudo
+
 Caso não dê certo, dê um:
+
 # vim /etc/sudoers
+
 3. Adicione a linha a seguir, abaixo da linha "User privilege specification":
+
 fulano ALL=(ALL) ALL
