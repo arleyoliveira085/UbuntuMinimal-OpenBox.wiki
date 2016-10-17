@@ -1,0 +1,12 @@
+Disposistivo -> inserir imagem de disco de convidados
+
+*copie os arquivos de dentro do disco para uma pasta
+dentro da der persmião de uso para : 
+
+chmod +x autorun.sh -> esse comando está dando permisão de execução
+do script para ser executado.
+
+depois disso execute o comando:
+
+./autorun.sh
+
