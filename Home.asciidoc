@@ -77,11 +77,11 @@ Solução
 
 2. Dê o comando:
 
-# visudo
+ visudo
 
 Caso não dê certo, dê um:
 
-# vim /etc/sudoers
+ vim /etc/sudoers
 
 3. Adicione a linha a seguir, abaixo da linha "User privilege specification":
 
