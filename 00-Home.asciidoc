@@ -24,6 +24,18 @@ e automaticamente ajusta a tela :P
 
 mount -t vboxsf pastacompartilhadacomvm /home/lubuntu/montado
 
+Caso der algum erro use: 
+
+Crie a pasta a ser montada:
+
+sudo mkdir /mnt/nome_pasta
+
+Montando:
+
+sudo mount -t vboxsf nome_pasta_compartilhada /mnt/nome_pasta
+
+Lembrando que: "nome_pasta_compartilhada" = nome da pasta criada no primeiro passo
+
 ---------------------------------------
 ##########################################
 #Criando lançador no OPENBOX na area de trabalho #
