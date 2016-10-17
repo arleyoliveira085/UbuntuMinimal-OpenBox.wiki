@@ -8,5 +8,44 @@ do script para ser executado.
 
 depois disso execute o comando:
 
-./autorun.sh
 
+apt-get update
+
+Instale as atualizações de segurança mais recentes:
+
+apt-get upgrade
+
+Instale os pacotes necessários:
+
+apt-get install build-essential module-assistant
+
+Configure seu sistema para a construção de módulos do kernel:
+
+m-a prepare
+
+No menu da janela da VM, clique em Dispositivos > Instalar Adicionais para Convidado. Insto colocará um CD virtual na VM o 
+qual deve ser montado autoamticamente. Caso não seja montado automaticamente, monte com o 
+
+comando abaixo:
+mount /dev/cdrom /mnt
+
+Agora copie o script de instalação dos Adicionais para Convidado para uma pasta do HD virtual:
+
+cp /mnt/VBoxLinuxAdditions.run /tmp
+
+Dê permissão de execução para o script:
+
+chmod +x /tmp/VBoxLinuxAdditions.run
+
+E execute-o:
+
+/tmp/VBoxLinuxAdditions.run
+
+O restante do processo de instalação é automático.
+Para finalizar, reinicie o Debian da VM:
+
+shutdown -r now
+
+Pronto! Agora faça os testes aumentando e diminuindo o tamanho da janela.
+
+Espero ter ajudado.
