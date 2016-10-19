@@ -27,10 +27,10 @@ fi
 ----------------------------------------------------------------------------------------
 
 
-# mv add-apt-repository /usr/sbin
+ mv add-apt-repository /usr/sbin
 
-# chmod o+x /usr/sbin/add-apt-repository
+ chmod o+x /usr/sbin/add-apt-repository
 
-# chown root:root /usr/sbin/add-apt-repository
+ chown root:root /usr/sbin/add-apt-repository
 
 Assim sempre que quisermos adicionar um ppa, basta digitar o comando igual no Ubuntu.
