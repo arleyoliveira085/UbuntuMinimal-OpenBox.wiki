@@ -1,0 +1,3 @@
+Download iso debian varios ambientes gráficos:
+
+http://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/
