@@ -5,3 +5,5 @@ sudo add-apt-repository "deb http://ppa.launchpad.net/ricotz/docky/ubuntu precis
 sudo apt-get update
 
 sudo apt-get install plank
+
+mais informações: http://entornosgnulinux.com/2015/05/13/plank-0-9-1-en-debian-jessie/
