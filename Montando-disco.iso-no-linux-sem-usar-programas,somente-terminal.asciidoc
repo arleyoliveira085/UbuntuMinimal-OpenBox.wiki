@@ -1,0 +1,5 @@
+Montando disco.iso no linux sem usar programas,somente terminal
+
+sudo mount -o loop /pastaOrigem/nomeDoArquivo.iso /mnt/PastaDestino
+
+
