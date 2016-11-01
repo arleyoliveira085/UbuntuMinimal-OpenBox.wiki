@@ -1,0 +1,22 @@
+Procure executar o comando:
+
+wine $home/.wine/drive_c/windows/regedit.exe
+
+
+caso contrario nao der certo acesse:
+
+cd home/.wine/drive_c/windows/
+
+wine regedit.exe
+
+pronto regedit aberto.
+
+Vá ao caminho:
+
+HKEY_CURRENT_USER\Software\Blizzard Entertainment\Warcraft III\Video
+
+Altere o valor dos seguintes itens para a sua resolução:
+
+--resheight
+--reswidth
+
