@@ -1,0 +1,12 @@
+Desativando filmes de introdução
+
+Os filmes não são exibidos corretamente e não podem ser abortados. Então nós os definimos para serem vistos.
+
+    Abra um terminal, execute 
+
+  regedit
+
+    Vamos para 
+
+  HKEY_CURRENT_USER \ Software \ Blizzard Entertainment \ Warcraft III \ Misc
+Defina "seenintromovie" como "1".
