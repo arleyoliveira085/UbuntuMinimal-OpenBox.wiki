@@ -17,6 +17,7 @@ HKEY_CURRENT_USER\Software\Blizzard Entertainment\Warcraft III\Video
 
 Altere o valor dos seguintes itens para a sua resolução:
 
---resheight
---reswidth
+--resheight para altura, altere para largura de tela e marque como decimal
+
+--reswidth para largura, altere para largura de tela e marque como decimal
 
