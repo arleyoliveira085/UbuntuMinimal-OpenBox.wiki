@@ -9,6 +9,8 @@
 #                      Feito por: Arley Oliveira                                   #
 ####################################################################################
 
+!!!PARA USAR GERENCIADOR DE LOGIN E INTERFACE GRAFICA AUTOMÁTICA VÁ PARA O TUTORIAL 05!!
+
 Com o intuito de ajudar varias pessoas a se aprofundar a montar um linux somente com programas e componentes essenciais
 montei esse tutorial,então não se aplica em casos de uso em empresas,pois como citado acima o sistema não possui cript-
 ografia e pode ficar desprotegido,utilize em maquinas antigas e que iriam ser jogadas no lixo(Alguns dos procedimentos
