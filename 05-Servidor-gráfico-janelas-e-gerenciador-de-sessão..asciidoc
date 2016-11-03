@@ -1,0 +1,34 @@
+Servidor gráfico/janelas e gerenciador de sessão.
+
+
+-------------------------------------------------------------------------------------
+####################################################################################
+#         Instalando Servidor Gráfico e Gerenciador de Janelas: OpenBox            #
+#                                                                                  #
+####################################################################################
+-------------------------------------------------------------------------------------
+comando: apt-get install xinit openbox
+
+obs:xinit é o inicializador de servidor grafico
+
+-------------------------------------------------------------------------------------
+####################################################################################
+#                                                                                  #
+#               DEBIAN/UBUNTU gerenciador de login                                 #
+#                                                                                  #
+####################################################################################
+-------------------------------------------------------------------------------------
+
+Instalar o gerenciador de login
+
+apt-get install lightdm xdm
+
+por padrão escolha o lightdm.
+
+alternando de gerenciador de login:
+
+dpkg-reconfigure gdm
+
+ao reinicar a maquina, já vai está o gerenciador de login e o Openbox já iniciará com o s.o
+
+https://concani3.wordpress.com/2014/09/06/gerenciadores-de-login-no-debian/
