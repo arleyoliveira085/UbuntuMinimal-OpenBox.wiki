@@ -1,0 +1,25 @@
+Aumentar e dimensionar o tamanho do disco da vm no virtual box
+
+1º PASSO: modifique a classe PATH do Sistema operacional para que possa chamar os comandos
+da virtualbox em qualquer lugar.
+
+2º PASSO: adcione o endereço da virtual box na variável PATH
+
+3º PASSO: Busque o endereço o qual está armazenado a(s) maquina(s) virtuais,não confundir
+com endereço onde a virtualbox está instalada.
+
+4º PASSO: Entre no endereço da maquina virtual o que deseja fazer a alteração no,exemplo o
+nome da minha maquina virtual é "clone" endereco: C:\Users\ArleyOliveira\VirtualBox VMs\clone
+
+5º PASSO: Dentro da pasta da VM, não selecione nem um aquivo ou pasta, apenas segure a tecla
+SHIFT e o Botão Direto do Mouse e selecione essa opção:
+
+6º PASSO: Utilize o comando o qual :
+
+vboxmanage modifyhd suamaquina.vdi --resize 15000
+
+suamaquina.vdi =o hd da sua vm
+
+--resize 15000 == o tamanho do disco,nesse caso está para 15 mil mega byte ou 15gb
+
+*em seguida é só executar e esperar a porcentagem
