@@ -1,0 +1,35 @@
+Como criar atalhos/lançadores no desktop
+
+
+Um lançador é um arquivo de texto comum (com permissão de execução) e flags de identificação.
+
+Não vou entrar em muitos detalhes... Só precisamos saber que a identificação para lançadores no Desktop chama-se:
+
+[Desktop Entry]
+
+e fica no seu arquivo.
+
+Essa identificação (flag) faz com que o sistema operacional interprete este arquivo como lançador do Desktop.
+
+Você só precisa saber de 5 coisas:
+
+    Criar um arquivo (com extensão ".desktop") e dar permissão de execução para ele.
+    Dizer que o arquivo é um atalho de desktop (um lançador).
+    Dizer o tipo de atalho que esse lançador vai ser.
+    Um nome - é sempre bom, ajuda a identificar o lançador.
+    Por fim, o ícone, também é sempre bom colocar, ajuda a identificar seus lançadores. 
+
+
+Então, mãos a obra. Vamos fazer um lançador para o site do UOL usando o Firefox.
+
+Primeiro devo criar um arquivo ".desktop" no nosso Desktop:
+
+touch /home/$USER/Desktop/uol_lancador.desktop
+
+Agora vamos dar permissão de execução para este arquivo:
+
+chmod +x /home/$USER/Desktop/uol_lancador.desktop
+
+Depois, abro este arquivo com o editor de minha preferência. Exemplo:
+
+vim /home/$USER/Desktop/uol_lancador.desktop
