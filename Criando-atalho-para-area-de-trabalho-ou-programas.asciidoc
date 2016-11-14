@@ -32,7 +32,9 @@ chmod +x /home/$USER/Desktop/uol_lancador.desktop
 
 Depois, abro este arquivo com o editor de minha preferência. Exemplo:
 
-vim /home/$USER/Desktop/uol_lancador.desktop
+vim /home/$USER/Desktop/nome_atalho.desktop
+
+adcione os comandos a baixo
 
 
 --------------------------------------------------------------------------------------------
