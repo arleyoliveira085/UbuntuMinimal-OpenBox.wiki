@@ -33,3 +33,15 @@ chmod +x /home/$USER/Desktop/uol_lancador.desktop
 Depois, abro este arquivo com o editor de minha preferência. Exemplo:
 
 vim /home/$USER/Desktop/uol_lancador.desktop
+
+
+--------------------------------------------------------------------------------------------
+[Desktop Entry] 
+Type=Application 
+Name=NomeAplicativo -> Nome do Aplicativo 
+Comment=Comentário aplicativo -> Comentário 
+Icon=/opt/jxplorer/images/logo_32_trans.gif -> Icone 
+Exec=/opt/jxplorer/jxplorer.sh -> Executável 
+Terminal=false -> Vai executar em terminal ou não.
+
+--------------------------------------------------------------------------------------------
