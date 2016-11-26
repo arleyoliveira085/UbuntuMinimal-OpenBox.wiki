@@ -9,4 +9,14 @@ Nessa pasta temos as bibliotecas para instalar no sistema e o emulador:
 
 https://drive.google.com/drive/folders/0B8VgsBpgFga1cjFsdk1xb0pIUms?usp=sharing
 
-vamos ao primeiro passo:
+------------------------------------------
+EMULADOR DE PLAYSTATION 1
+------------------------------------------
+
+no meu fica uma tela preta e depois fecha sozinho, para resolver basta abrir o arquivo.
+
+Na sua home ative para ver arquivos ocultos e acesse : /.pcsx/pcsx.cfg 
+altere o arquivo  com os parametros  CPU = 0 PARA CPU = 1
+
+na 2º opção, basta abrir o pcsx clicar na 
+aba de configurações > cpu > ativar interpretador da CPU(deixe marcada)
