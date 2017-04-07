@@ -104,7 +104,8 @@ Salve o arquivo e reinicie.
 ####################################################################################
 -----------------------------------------------------------------------------------------
 Instale o programa que vai trocar seu wallpaper:
-comando : apt-get install feh
+comando : preferencia:  sudo aptitude install feh
+          outro comando : apt-get install feh
 
 em seguida procure no diretório do usuário o seguinte arquivo:
 
