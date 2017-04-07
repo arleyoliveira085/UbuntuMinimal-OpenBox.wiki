@@ -171,6 +171,10 @@ Repita o comando : alsactl init
 Pronto seu plugin de audio está funcionando,verifique se ao reiniciar continua ativo,no meu caso só precisei utilizar 
 uma vez e ele já ativa.
 
+caso não funcione, tente instalar o 
+
+apt-get install alsa-base alsa-utils
+
 Pode ser que se ele não inicializar junto com o s.o,precise botar o comando para executar junto com o openbox.
 
 Depois disso adicione a barra de volume na barra de tarefas fo lxpanel, para isso clic com o direito do na barra de tarefas
